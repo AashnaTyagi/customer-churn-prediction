@@ -121,21 +121,21 @@ The system then predicts whether the customer is likely to churn along with chur
 
 ---
 
-### Prediction Result
+### Customer Input Interface  
 
-![Prediction Result](screenshots/app_interface2.png)
-
----
-
-### Churn Prediction Example
-
-![Churn Example](screenshots/app_interface3.png)
+![Input Interface](screenshots/app_interface2.png)
 
 ---
 
-### Full Application Interface
+###  Prediction Result
 
-![Full Interface](screenshots/app_interface4.png)
+![Prediction Result](screenshots/app_interface3.png)
+
+---
+
+### Command Prompt
+
+![Terminal](screenshots/app_interface4.png)
 
 ---
 
